@@ -6,7 +6,7 @@
     + [Recovering a Service](https://github.com/Health-Nexus/drs/wiki/Recovering-a-Service)
 * [Keys](https://github.com/Health-Nexus/drs/wiki/Keys)
     + [Creating & Issuing](https://github.com/Health-Nexus/drs/wiki/Creating-&-Issuing)
-    + Permissions
+    + [Permissions](https://github.com/Health-Nexus/drs/wiki/Permissions)
     + Sharing
     + Selling
     + Trading
