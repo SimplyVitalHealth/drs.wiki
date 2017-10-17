@@ -4,3 +4,16 @@ At the core of HealthDRS is the immutable record of registered services, ownersh
 * [Sharing a Service](https://github.com/Health-Nexus/drs/wiki/Sharing-a-Service)
 * [Recovering a Service](https://github.com/Health-Nexus/drs/wiki/Recovering-a-Service)
 * [Service Related Functions](https://github.com/Health-Nexus/drs/wiki/Service-Related-Functions)
+
+### Solidity 
+```js
+
+    struct Service {
+        string url;
+        address owner;
+    }
+
+    mapping (bytes32 => Service) public services;
+    bytes32[] public serviceList;
+
+```
