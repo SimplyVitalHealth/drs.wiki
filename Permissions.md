@@ -1,6 +1,6 @@
 Keys are created unable to sell, trade, or share. The service owner can selectively enable or disable these permissions by passing boolean values for canShare, canTrade, and canSell along with the key id to setKeyPermissions function. 
 
-When disabling these permission any active trade offers, sales offers, or shared owners will be disable for that key. 
+When disabling these permission any active trade offers, sales offers, or shared owners will be removed for that key. 
 
 ### Solidity 
 ```js
