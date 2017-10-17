@@ -2,7 +2,7 @@ Keys can only be sold if assigned canSell permissions by the service owner. If e
 
 When creating a sales offer with a _canSell value of false, future sales of the key will be disabled at the point of sale. The key owner can cancel a sales offer by passing the key to the cancelSalesOffer function. 
 
-To purchase a key that's been offered to you pass the key and the price you agree to pay to the purchaseKey function. This requires that you have previously authorized the HealthDRS contract to spend a sufficient amount of HLTH tokens to cover the purchase price. 
+To purchase a key that's been offered to you pass the key and the price you agree to pay to the purchaseKey function. This requires that you have previously authorized the HealthDRS contract to spend a sufficient amount of HLTH to cover the purchase price. 
 
 A successful sale will return a transaction with a logged KeySold event. 
 
