@@ -1,4 +1,4 @@
-## Solidty 
+## Solidity 
 ```js
     function createService(string url) public {
         bytes32 id = keccak256(url);
