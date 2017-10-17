@@ -1,8 +1,8 @@
 Keys are identified by the keccak256 hash of: the service id, the time the key is created, the address the key is issued to. This makes them impractical to regenerate so the key should be stored. 
 
-To create a key a service owner must pass the service's id they want to create a key for to the createKey function. This creates a new key for that service and issues it to the service owner. 
+A service owner can create a key by passing a service to the createKey function. This creates a new key for that service and issues it to the service owner's account. A transaction will be returned with a log containing a KeyCreated event denoting the new _owner, and the new _key. 
 
-A transaction will be returned with a log containing a KeyCreated event denoting the new owner as _owner, and the new key as _key. 
+Alternatively you can pass an account address and service to the issueKey function to directly issue a key to any account address. 
 
 
 ### Solidity 
