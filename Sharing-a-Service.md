@@ -4,12 +4,14 @@ Shared owners can be added and removed by any service owner, however the primary
 
 ### Solidity 
 ```js
-
+    
+    //used to insure only service owners can use certain functions
     modifier ownsService(bytes32 service) {
         require(isServiceOwner(service, msg.sender));
         _;
     }
 
+    //can be owned by primary owner, or list of shared owners
     function isServiceOwner(bytes32 service, address account) 
         public 
         constant
