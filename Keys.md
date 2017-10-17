@@ -1,4 +1,22 @@
-todo
+Keys establish a relationship between accounts and services. Only a service owner can create a key, and only for a service they own. A key's service is immutable granting irrevocable rights to the related service owners.  
+
+### Solidity 
+```js
+
+    struct Key {
+        address owner;
+        bool canShare;
+        bool canTrade;
+        bool canSell;
+        bytes32 service;
+    }
+
+    mapping(bytes32 => Key) keys;
+    bytes32[] public keyList;
+
+```
+
+More: 
 
 * [Creating & Issuing](https://github.com/Health-Nexus/drs/wiki/Creating-&-Issuing)
 * [Permissions](https://github.com/Health-Nexus/drs/wiki/Permissions)
