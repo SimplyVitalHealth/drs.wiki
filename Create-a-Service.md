@@ -10,6 +10,9 @@ You will need the service id to create or manage keys so it should be stored for
         address owner;
     }
 
+    mapping (bytes32 => Service) public services;
+    bytes32[] public serviceList;
+
     event ServiceCreated(address indexed _owner, bytes32 indexed _service);
 
     function createService(string url) public {
