@@ -1,5 +1,5 @@
 At the core of HealthDRS is the immutable record of registered services, ownership and the authority service owners have over the keys they create and issue. Any account is free to create services and issue keys. 
 
-* Create a Service
-* Sharing a Service
-* Recovering a Service key
+* [Create a Service](https://github.com/Health-Nexus/drs/wiki/Create-a-Service)
+* [Sharing a Service](https://github.com/Health-Nexus/drs/wiki/Sharing-a-Service)
+* [Recovering a Service](https://github.com/Health-Nexus/drs/wiki/Recovering-a-Service)
