@@ -4,6 +4,7 @@
     + [Create a Service](https://github.com/Health-Nexus/drs/wiki/Create-a-Service)
     + [Sharing a Service](https://github.com/Health-Nexus/drs/wiki/Sharing-a-Service)
     + [Recovering a Service](https://github.com/Health-Nexus/drs/wiki/Recovering-a-Service)
+    + [Service Related Functions](https://github.com/Health-Nexus/drs/wiki/Service-Related-Functions)
 * [Keys](https://github.com/Health-Nexus/drs/wiki/Keys)
     + [Creating & Issuing](https://github.com/Health-Nexus/drs/wiki/Creating-&-Issuing)
     + [Permissions](https://github.com/Health-Nexus/drs/wiki/Permissions)
