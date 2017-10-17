@@ -10,6 +10,14 @@ A successful sale will return a transaction with a logged KeySold event.
 ### Solidity 
 ```js
 
+    struct SalesOffer {
+        address buyer;
+        uint price;
+        bool canSell;
+    }
+    mapping(bytes32 => SalesOffer) public salesOffers;
+    event KeySold(bytes32 _key, address indexed _seller, address indexed _buyer, uint _price);
+
     /**
     * Sell Keys
     * Services have to authorize keys for sale. 
