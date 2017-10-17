@@ -3,4 +3,4 @@ The HealthDRS contract is designed to support multiple DRS implementations concu
 
 Keys are unique ownable records that can be used to establish the identity of valid offchain service consumers though a process that requires verifying messages signed by the key owner. Services can permission keys to extend the default functionality to enable trading, sharing, and selling. 
 
-Enabling selling allow for keys to be sold using Health Cash (HLTH).  
+Enabling selling allows for keys to be sold using Health Cash (HLTH).  
