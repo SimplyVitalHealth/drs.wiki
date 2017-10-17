@@ -1,4 +1,3 @@
 <p align="center">
-SimplyVital Health - Health Nexus
-https://www.simplyvitalhealth.com/
+[SimplyVital Health - Health Nexus](https://www.simplyvitalhealth.com/)
 </p>
