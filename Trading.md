@@ -7,7 +7,6 @@ You can cancel a trade offer by creating another trade offer to override the pre
 
     //one trade offer per key
     mapping(bytes32 => bytes32) public tradeOffers;
-
     event KeysTraded(bytes32 indexed _key1, bytes32 indexed _key2);
 
     function tradeKey(bytes32 have, bytes32 want)
