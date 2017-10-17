@@ -1,0 +1,1 @@
+The Health Nexus decentralized record service (DRS) provides the blockchain component of the initial secure data access protocol. 
