@@ -1,4 +1,4 @@
-<p style='align: center'>
+<p align="center">
 SimplyVital Health - Health Nexus
 https://www.simplyvitalhealth.com/
 </p>
