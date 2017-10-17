@@ -8,6 +8,7 @@ The Health Nexus decentralized record service (DRS) smart-contract is the blockc
     + [Create a Service](https://github.com/Health-Nexus/drs/wiki/Create-a-Service)
     + [Sharing a Service](https://github.com/Health-Nexus/drs/wiki/Sharing-a-Service)
     + [Recovering a Service](https://github.com/Health-Nexus/drs/wiki/Recovering-a-Service)
+    + [Service Related Functions](https://github.com/Health-Nexus/drs/wiki/Service-Related-Functions)
 * [Keys](https://github.com/Health-Nexus/drs/wiki/Keys)
     + [Creating & Issuing](https://github.com/Health-Nexus/drs/wiki/Creating-&-Issuing)
     + [Permissions](https://github.com/Health-Nexus/drs/wiki/Permissions)
@@ -16,5 +17,8 @@ The Health Nexus decentralized record service (DRS) smart-contract is the blockc
     + [Trading](https://github.com/Health-Nexus/drs/wiki/Trading)
     + [Key Data](https://github.com/Health-Nexus/drs/wiki/Key-Data)
     + [Recovering a Key](https://github.com/Health-Nexus/drs/wiki/Recovering-a-Key)
+    + [Key Related Functions](https://github.com/Health-Nexus/drs/wiki/Key-Related-Functions)
 * [Using Health Cash (HLTH)](https://github.com/Health-Nexus/drs/wiki/Using-Health-Cash-(HLTH))
 * [Updating](https://github.com/Health-Nexus/drs/wiki/Updating)
+
+
