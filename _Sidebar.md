@@ -7,7 +7,7 @@
 * [Keys](https://github.com/Health-Nexus/drs/wiki/Keys)
     + [Creating & Issuing](https://github.com/Health-Nexus/drs/wiki/Creating-&-Issuing)
     + [Permissions](https://github.com/Health-Nexus/drs/wiki/Permissions)
-    + Sharing
+    + [Sharing](https://github.com/Health-Nexus/drs/wiki/Sharing)
     + Selling
     + Trading
     + Key Data
