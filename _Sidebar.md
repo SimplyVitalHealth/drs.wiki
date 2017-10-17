@@ -12,7 +12,7 @@
     + [Trading](https://github.com/Health-Nexus/drs/wiki/Trading)
     + [Key Data](https://github.com/Health-Nexus/drs/wiki/Key-Data)
     + [Recovering a Key](https://github.com/Health-Nexus/drs/wiki/Recovering-a-Key)
-* Using Health Cash (HLTH)
+* [Using Health Cash (HLTH)](https://github.com/Health-Nexus/drs/wiki/Using-Health-Cash-(HLTH))
 * Updating
 
 
