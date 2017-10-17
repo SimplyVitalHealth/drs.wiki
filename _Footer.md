@@ -1,3 +1,3 @@
 <p align="center">
-[SimplyVital Health](https://www.simplyvitalhealth.com/)
+<a href="https://www.simplyvitalhealth.com/">SimplyVital Health</a>
 </p>
