@@ -9,7 +9,7 @@
     + [Permissions](https://github.com/Health-Nexus/drs/wiki/Permissions)
     + [Sharing](https://github.com/Health-Nexus/drs/wiki/Sharing)
     + [Selling](https://github.com/Health-Nexus/drs/wiki/Selling)
-    + Trading
+    + [Trading](https://github.com/Health-Nexus/drs/wiki/Trading)
     + Key Data
     + Recovering a Key
 * Using Health Cash (HLTH)
