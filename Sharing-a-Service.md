@@ -11,7 +11,7 @@ Shared owners can be added and removed by any service owner, however the primary
         _;
     }
 
-    //can be owned by primary owner, or list of shared owners
+    //can be owned by primary owner, or by shared owners
     function isServiceOwner(bytes32 service, address account) 
         public 
         constant
