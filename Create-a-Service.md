@@ -1,33 +1,15 @@
 ## Example
 ```js
-var html = require('choo/html')
-var log = require('choo-log')
-var choo = require('choo')
-
-var app = choo()
-app.use(log())
-app.use(countStore)
-app.route('/', mainView)
-app.mount('body')
-
-function mainView (state, emit) {
-  return html`
-    <body>
-      <h1>count is ${state.count}</h1>
-      <button onclick=${onclick}>Increment</button>
-    </body>
-  `
-
-  function onclick () {
-    emit('increment', 1)
-  }
-}
-
-function countStore (state, emitter) {
-  state.count = 0
-  emitter.on('increment', function (count) {
-    state.count += count
-    emitter.emit('render')
-  })
-}
+   /**
+   * Create Services & Keys
+   * Keys can also be issued to accounts
+   */
+    function createService(string url) public {
+        bytes32 id = keccak256(url);
+        require(services[id].owner == address(0)); //prevent overwriting
+        services[id].owner = msg.sender;
+        services[id].url = url;
+        serviceList.push(id);
+        ServiceCreated(msg.sender, id);
+    }
 ```
