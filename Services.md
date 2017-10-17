@@ -14,7 +14,7 @@ In HealthDRS a service is represented by the keccak256 hash of its url, and stor
     bytes32[] public serviceList;
 
 ```
-More
+More:
 
 * [Create a Service](https://github.com/Health-Nexus/drs/wiki/Create-a-Service)
 * [Sharing a Service](https://github.com/Health-Nexus/drs/wiki/Sharing-a-Service)
