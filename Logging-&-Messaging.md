@@ -1,3 +1,5 @@
+This contract provides two general purpose events, Message and Log, that a decentralized app or gatekeeper service can use. A third event, Access, can only be created by a service owner for any on their service's keys. This is to enable an immutable auditable access record.  
+
 ### Solidity 
 ```js
    
@@ -19,11 +21,6 @@
              uint _time, 
              string _data);  
 
-   /**
-   * Logging & Messaging
-   * functions for creating an auditable record of activity.
-   * A service can log access from any of its keys.
-   */
    function logAccess(bytes32 key, string data)
        public
        validKey(key)
