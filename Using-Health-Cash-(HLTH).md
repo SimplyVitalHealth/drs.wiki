@@ -1,4 +1,4 @@
-The HealthDRS contract allows for the purchase of keys using Health Cash (HLTH). To purchase a key with HLTH this contract needs to be explicitly allocated HLTH to spend on your behalf using the standard EIP 20 approve function. 
+The HealthDRS contract allows for the purchase of keys using Health Cash (HLTH). To purchase a key with HLTH this contract needs to be allowed to spend HLTH on your behalf using the standard EIP 20 approve function. 
 
 ### Javascript
 ```js
