@@ -1,4 +1,4 @@
-This contract provides two general purpose events, Message and Log, that a decentralized app or gatekeeper service can use. A third event, Access, can only be created by a service owner for any on their service's keys. This is to enable an immutable auditable access record.  
+This contract provides two general purpose events, Message and Log, that a decentralized app or gatekeeper service can use. A third event, Access, can only be created by a service owner and only for their service's keys. This is to provide an immutable access record that can be audited.  
 
 ### Solidity 
 ```js
