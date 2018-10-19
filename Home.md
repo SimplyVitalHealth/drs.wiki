@@ -1,7 +1,9 @@
 <p align="center"><img src="https://github.com/Health-Nexus/drs/blob/master/assets/HN_token_transparent.png?raw=true" height="348"></p>
 
-NOTICE: The Health Nexus KeyPair System has supporting opensource projects that exemplify both the client side and server side way of integrating blockchain technology. These are examples projects intended to provide an idea of how you might integrate these smart contracts but are not the ONLY way to integrate them. 
+NOTICE: The Health Nexus KeyPair System has supporting open source projects that provide integration examples for client and server technology. These are intended to provide an idea of how one might integrate these smart contracts but are not the only way to integrate them.
 
+* Key Manager
+* Gatekeeper 
 
 # Health Nexus :: DRS
 The Health Nexus decentralized record service (DRS) smart-contract is the blockchain component of the phase one data access protocol. It contains flexible functionality to support a number of different data access applications. 
