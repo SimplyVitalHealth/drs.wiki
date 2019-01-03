@@ -2,7 +2,7 @@
 
 The Health Nexus KeyPair System has supporting open source projects that provide integration examples for client and server technology. These are example integrations, and can be use as a foundation to build your own integrations. 
 
-* [Key Manager](https://github.com/Health-Nexus/KeyManager)
+* [Key Pair System](https://github.com/Health-Nexus/KeyManager)
 * [Gatekeeper](https://github.com/Health-Nexus/GateKeeper-Python) 
 
 # Health Nexus :: DRS
